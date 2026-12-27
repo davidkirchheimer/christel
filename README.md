@@ -121,6 +121,12 @@ are expected in German.
 | [PLAN.md](PLAN.md) | Every design decision, with its reason |
 | [docs/stored_format.md](docs/stored_format.md) | The exact format of the database and the PDFs |
 
+## Made with
+
+- **Claude Code (CLI):** planning, programming and testing, in conversation
+- **Visual Studio Code:** the editor
+- **Claude Desktop:** the interface for everyday use, and the place where a person tested it
+
 **Licence:** [MIT](LICENSE). Use it as you like, at your own risk.
 
 **Changing something?** Run `.venv\Scripts\python.exe tests\gold.py` first and afterwards. It must end with "GOLD STANDARD PASSED". On a Mac or
