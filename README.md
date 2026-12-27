@@ -32,6 +32,12 @@ charm of Claude, and christel adds what a chat alone doesn't have:
   account. There are no tokens to buy, and your plan's limits keep the spending under tight control. Prefer to pay per token? It also runs with an API key, of course: one
   line in `.env`.
 
+## Made with
+
+- **Claude Code (CLI):** planning, programming and testing, in conversation
+- **Visual Studio Code:** for steering the work and reading the code
+- **Claude Desktop:** the interface for everyday use, and the place where a person tested it
+
 ## Example
 
 | You | christel |
@@ -120,12 +126,6 @@ are expected in German.
 | [RELEASE_NOTES.md](RELEASE_NOTES.md) | What each version brings |
 | [PLAN.md](PLAN.md) | Every design decision, with its reason |
 | [docs/stored_format.md](docs/stored_format.md) | The exact format of the database and the PDFs |
-
-## Made with
-
-- **Claude Code (CLI):** planning, programming and testing, in conversation
-- **Visual Studio Code:** the editor
-- **Claude Desktop:** the interface for everyday use, and the place where a person tested it
 
 **Licence:** [MIT](LICENSE). Use it as you like, at your own risk.
 
