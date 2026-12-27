@@ -1,0 +1,53 @@
+{
+  "file": "scan_18a.pdf",
+  "what": "18a: the IBAN is smudged",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Glaserei Kristallklar",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Glaserei Kristallklar",
+    "number": "GK-0642",
+    "refers_to": null,
+    "issued": "2026-11-23",
+    "due": "2026-12-23",
+    "currency": "EUR",
+    "amount_demanded": "218.00",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "GK-0642"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "pay_to.iban": "DE27100777770209299700"
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "218.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/glaserei-kristallklar_gk-0642/2026-11-23_glaserei-kristallklar_invoice_gk-0642.pdf"
+    ],
+    "text": [
+      "Glaserei Kristallklar"
+    ],
+    "text_once": []
+  },
+  "expected_total": "218.00"
+}

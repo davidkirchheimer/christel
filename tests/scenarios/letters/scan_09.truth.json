@@ -1,0 +1,57 @@
+{
+  "file": "scan_09.pdf",
+  "what": "I: the 'new unsent bill of his own' that step 18 needs",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Hausarztpraxis Dr. Schönherr",
+    "creditor_also": [
+      "Dr. Schönherr"
+    ],
+    "role": "invoice",
+    "issuer": "Hausarztpraxis Dr. Schönherr",
+    "number": "HS-1186",
+    "refers_to": null,
+    "issued": "2026-12-04",
+    "due": "2027-01-08",
+    "currency": "EUR",
+    "amount_demanded": "47.30",
+    "fees": [],
+    "pay_to": {
+      "payee": "Hausarztpraxis Dr. Schönherr",
+      "iban": "DE88100900001234567892",
+      "bic": null,
+      "reference": "HS-1186"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "47.30"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/dr-schoenherr_hs-1186/2026-12-04_dr-schoenherr_invoice_hs-1186.pdf",
+      "archive_test/bill_medical/david/dr-schoenherr_hs-1186/2026-12-04_hausarztpraxis-dr-schoenherr_invoice_hs-1186.pdf",
+      "archive_test/bill_medical/david/hausarztpraxis-dr-schoenherr_hs-1186/2026-12-04_dr-schoenherr_invoice_hs-1186.pdf",
+      "archive_test/bill_medical/david/hausarztpraxis-dr-schoenherr_hs-1186/2026-12-04_hausarztpraxis-dr-schoenherr_invoice_hs-1186.pdf"
+    ],
+    "text": [
+      "Hausarztpraxis Dr. Schönherr",
+      "Grüßen"
+    ],
+    "text_once": [
+      "47,30",
+      "Blutentnahme"
+    ]
+  }
+}

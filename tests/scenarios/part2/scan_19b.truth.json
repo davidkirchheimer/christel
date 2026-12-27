@@ -1,0 +1,50 @@
+{
+  "file": "scan_19b.pdf",
+  "what": "19b: a normal bill with an unused direct debit form",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Sportverein Grün-Weiß Lüttenau",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Sportverein Grün-Weiß Lüttenau",
+    "number": "SV-2026-77",
+    "refers_to": null,
+    "issued": "2026-12-01",
+    "due": "2026-12-31",
+    "currency": "EUR",
+    "amount_demanded": "48.00",
+    "fees": [],
+    "pay_to": {
+      "payee": "Sportverein Grün-Weiß Lüttenau",
+      "iban": "DE27100777770209299700",
+      "bic": null,
+      "reference": "SV-2026-77"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g2",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "48.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/sportverein-gruen-weiss-luettenau_sv-2026-77/2026-12-01_sportverein-gruen-weiss-luettenau_invoice_sv-2026-77.pdf"
+    ],
+    "text": [
+      "Sportverein Grün-Weiß Lüttenau"
+    ],
+    "text_once": []
+  },
+  "expected_total": "48.00",
+  "expected_list": "to be transferred"
+}

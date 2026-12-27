@@ -1,0 +1,48 @@
+{
+  "file": "scan_02.pdf",
+  "what": "B: payment reminder for A",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Physiotherapie Grünspecht",
+    "creditor_also": [],
+    "role": "reminder",
+    "issuer": "Physiotherapie Grünspecht",
+    "number": null,
+    "refers_to": "PG-2026-0815",
+    "issued": "2026-12-18",
+    "due": "2027-01-04",
+    "currency": "EUR",
+    "amount_demanded": "184.50",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "PG-2026-0815"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/physiotherapie-gruenspecht_pg-2026-0815/2026-12-18_physiotherapie-gruenspecht_reminder.pdf"
+    ],
+    "text": [
+      "Physiotherapie Grünspecht"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

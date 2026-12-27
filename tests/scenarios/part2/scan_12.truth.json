@@ -1,0 +1,53 @@
+{
+  "file": "scan_12.pdf",
+  "what": "12: for Christel, c/o David",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "christel",
+    "creditor": "Labor Dr. Früh & Kollegen",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Labor Dr. Früh & Kollegen",
+    "number": "L-88120",
+    "refers_to": null,
+    "issued": "2026-09-09",
+    "due": "2026-10-09",
+    "currency": "EUR",
+    "amount_demanded": "55.70",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "L-88120"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "55.70"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/christel/labor-dr-frueh-kollegen_l-88120/2026-09-09_labor-dr-frueh-kollegen_invoice_l-88120.pdf"
+    ],
+    "text": [
+      "Labor Dr. Früh & Kollegen"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

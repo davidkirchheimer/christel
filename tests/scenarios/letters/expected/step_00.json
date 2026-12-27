@@ -1,0 +1,13 @@
+{
+  "step": "Asks for the current mode",
+  "scans": "..",
+  "database": "unchanged",
+  "inbox": [],
+  "pending": [],
+  "outbox": "absent",
+  "may_change": [],
+  "bills": [],
+  "reclaims": [],
+  "refunds": [],
+  "papers": []
+}

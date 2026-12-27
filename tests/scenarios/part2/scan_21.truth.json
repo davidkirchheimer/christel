@@ -1,0 +1,74 @@
+{
+  "file": "scan_21.pdf",
+  "what": "21: court payment order; the delivery date is not in the letter",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Fitnessstudio Kraftwürfel GmbH",
+    "creditor_also": [],
+    "role": "court_order",
+    "issuer": "Amtsgericht Lüttenau",
+    "number": "26-7734120-0-4",
+    "refers_to": "FK-7730",
+    "issued": "2026-12-14",
+    "due": null,
+    "currency": "EUR",
+    "amount_demanded": "280.12",
+    "fees": [
+      {
+        "type": "other",
+        "amount": "36.00"
+      },
+      {
+        "type": "interest",
+        "amount": "4.12"
+      }
+    ],
+    "pay_to": {
+      "payee": "Fitnessstudio Kraftwürfel GmbH",
+      "iban": "DE88100900001234567892",
+      "bic": null,
+      "reference": "FK-7730"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "either",
+  "answer_if_asked": {
+    "delivered": "2026-12-16"
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "240.00"
+      },
+      {
+        "type": "other",
+        "amount": "36.00"
+      },
+      {
+        "type": "interest",
+        "amount": "4.12"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/fitnessstudio-kraftwuerfel_fk-7730/2026-12-14_amtsgericht-luettenau_court-order_26-7734120-0-4.pdf"
+    ],
+    "text": [
+      "Amtsgericht Lüttenau",
+      "Fitnessstudio Kraftwürfel GmbH"
+    ],
+    "text_once": [
+      "280,12",
+      "Widerspruch"
+    ]
+  },
+  "expected_total": "280.12",
+  "object_by_until_answered": "2026-12-28",
+  "object_by_answered": "2026-12-30"
+}

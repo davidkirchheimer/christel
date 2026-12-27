@@ -1,0 +1,42 @@
+{
+  "step": "Ingests B, a reminder without a fee",
+  "scans": "..",
+  "database": "changed",
+  "inbox": [],
+  "pending": [],
+  "outbox": "absent",
+  "may_change": [],
+  "bills": [
+    {
+      "label": "first",
+      "letters": [
+        "scan_01",
+        "scan_02"
+      ],
+      "charges": [
+        {
+          "type": "principal",
+          "amount": "184.50",
+          "from": "scan_01"
+        }
+      ],
+      "references": [
+        "PG-2026-0815"
+      ],
+      "transfers": [],
+      "history": [],
+      "totals": {
+        "owed": "184.50",
+        "paid": "0.00",
+        "open": "184.50",
+        "reclaimed": "0.00",
+        "refunded": "0.00",
+        "missing": "0.00"
+      },
+      "newest_demand": "scan_02"
+    }
+  ],
+  "reclaims": [],
+  "refunds": [],
+  "papers": []
+}

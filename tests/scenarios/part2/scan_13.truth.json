@@ -1,0 +1,26 @@
+{
+  "file": "scan_13.pdf",
+  "what": "13: a letter, not a bill",
+  "truth": {
+    "category": "paper",
+    "addressee": "david",
+    "issuer": "Hausverwaltung Türkheim",
+    "date": "2026-12-03",
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": null,
+    "charges": [],
+    "transfers": [],
+    "path": [
+      "archive_test/paper/david/2026-12-03_hausverwaltung-tuerkheim_*.pdf"
+    ],
+    "text": [
+      "Hausverwaltung Türkheim"
+    ],
+    "text_once": []
+  }
+}

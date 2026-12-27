@@ -1,0 +1,63 @@
+{
+  "file": "scan_27.pdf",
+  "what": "27: a bill that David puts on hold",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Zahnarztpraxis Dr. Edelweiß",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Zahnarztpraxis Dr. Edelweiß",
+    "number": "ZE-2290",
+    "refers_to": null,
+    "issued": "2026-12-03",
+    "due": "2027-01-04",
+    "currency": "EUR",
+    "amount_demanded": "74.90",
+    "fees": [],
+    "pay_to": {
+      "payee": "Zahnarztpraxis Dr. Edelweiß",
+      "iban": "DE12500105170648489890",
+      "bic": null,
+      "reference": "ZE-2290"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "74.90"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/zahnarztpraxis-dr-edelweiss_ze-2290/2026-12-03_zahnarztpraxis-dr-edelweiss_invoice_ze-2290.pdf"
+    ],
+    "text": [
+      "Zahnarztpraxis Dr. Edelweiß"
+    ],
+    "text_once": [
+      "74,90",
+      "Zahnreinigung am"
+    ]
+  },
+  "then": {
+    "put_on_hold": {
+      "note": "Praxis angeschrieben, Antwort abwarten",
+      "until": null
+    }
+  },
+  "expected_after": {
+    "open": "74.90",
+    "in_totals": true,
+    "expected_list": "don't pay yet",
+    "note": "Praxis angeschrieben, Antwort abwarten"
+  }
+}

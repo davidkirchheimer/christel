@@ -1,0 +1,50 @@
+{
+  "file": "scan_16a.pdf",
+  "what": "16a: the invoice",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Tischlerei Eschenbrück",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Tischlerei Eschenbrück",
+    "number": "TE-3120",
+    "refers_to": null,
+    "issued": "2026-08-24",
+    "due": "2026-09-24",
+    "currency": "EUR",
+    "amount_demanded": "312.00",
+    "fees": [],
+    "pay_to": {
+      "payee": "Tischlerei Eschenbrück",
+      "iban": "DE12500105170648489890",
+      "bic": null,
+      "reference": "TE-3120"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "312.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/tischlerei-eschenbrueck_te-3120/2026-08-24_tischlerei-eschenbrueck_invoice_te-3120.pdf"
+    ],
+    "text": [
+      "Tischlerei Eschenbrück"
+    ],
+    "text_once": [
+      "geölt"
+    ]
+  }
+}

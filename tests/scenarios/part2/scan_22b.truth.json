@@ -1,0 +1,50 @@
+{
+  "file": "scan_22b.pdf",
+  "what": "22b: a medical bill that was reclaimed",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Orthopädie am Mühlbach",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Orthopädie am Mühlbach",
+    "number": "OM-0917",
+    "refers_to": null,
+    "issued": "2026-10-26",
+    "due": "2026-11-26",
+    "currency": "EUR",
+    "amount_demanded": "58.00",
+    "fees": [],
+    "pay_to": {
+      "payee": "Orthopädie am Mühlbach",
+      "iban": "DE68210501700012345678",
+      "bic": null,
+      "reference": "OM-0917"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g2",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "58.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/orthopaedie-am-muehlbach_om-0917/2026-10-26_orthopaedie-am-muehlbach_invoice_om-0917.pdf"
+    ],
+    "text": [
+      "Orthopädie am Mühlbach"
+    ],
+    "text_once": [
+      "Röntgenaufnahme der Schulter"
+    ]
+  }
+}

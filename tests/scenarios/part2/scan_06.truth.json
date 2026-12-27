@@ -1,0 +1,55 @@
+{
+  "file": "scan_06.pdf",
+  "what": "6: impossible date, 31.02.2026",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Gärtnerei Blütenmeer",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Gärtnerei Blütenmeer",
+    "number": "GB-771",
+    "refers_to": null,
+    "issued": null,
+    "due": null,
+    "currency": "EUR",
+    "amount_demanded": "149.00",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "GB-771"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "issued",
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "issued": "2026-03-02",
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "149.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/gaertnerei-bluetenmeer_gb-771/2026-03-02_gaertnerei-bluetenmeer_invoice_gb-771.pdf"
+    ],
+    "text": [
+      "Gärtnerei Blütenmeer"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

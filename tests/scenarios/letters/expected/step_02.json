@@ -1,0 +1,41 @@
+{
+  "step": "Says that A is for David",
+  "scans": "..",
+  "database": "changed",
+  "inbox": [],
+  "pending": [],
+  "outbox": "absent",
+  "may_change": [],
+  "bills": [
+    {
+      "label": "first",
+      "letters": [
+        "scan_01"
+      ],
+      "charges": [
+        {
+          "type": "principal",
+          "amount": "184.50",
+          "from": "scan_01"
+        }
+      ],
+      "references": [
+        "PG-2026-0815"
+      ],
+      "transfers": [],
+      "history": [],
+      "totals": {
+        "owed": "184.50",
+        "paid": "0.00",
+        "open": "184.50",
+        "reclaimed": "0.00",
+        "refunded": "0.00",
+        "missing": "0.00"
+      },
+      "newest_demand": "scan_01"
+    }
+  ],
+  "reclaims": [],
+  "refunds": [],
+  "papers": []
+}

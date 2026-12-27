@@ -1,0 +1,5 @@
+{
+  "file": "scan_07.pdf",
+  "what": "damaged PDF",
+  "expected_outcome": "failed"
+}

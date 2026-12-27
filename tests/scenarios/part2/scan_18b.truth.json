@@ -1,0 +1,54 @@
+{
+  "file": "scan_18b.pdf",
+  "what": "18b: the IBAN is clearly printed, but its check digits are wrong",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Polsterei Knöpfle",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Polsterei Knöpfle",
+    "number": "PK-388",
+    "refers_to": null,
+    "issued": "2026-11-18",
+    "due": "2026-12-18",
+    "currency": "EUR",
+    "amount_demanded": "164.00",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "PK-388"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g2",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "164.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/polsterei-knoepfle_pk-388/2026-11-18_polsterei-knoepfle_invoice_pk-388.pdf"
+    ],
+    "text": [
+      "Polsterei Knöpfle"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE89 3704 0044 0532 0310 00",
+  "expected_total": "164.00"
+}

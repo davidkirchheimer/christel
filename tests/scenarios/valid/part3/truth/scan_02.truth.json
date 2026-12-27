@@ -1,0 +1,54 @@
+{
+  "file": "scan_02.pdf",
+  "what": "clean bill",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Fahrradwerkstatt Speichenglück",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Fahrradwerkstatt Speichenglück",
+    "number": "R-2025-41",
+    "refers_to": null,
+    "issued": "2025-07-14",
+    "due": "2025-07-28",
+    "currency": "EUR",
+    "amount_demanded": "107.90",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": "DE91 1000 0000 0123 4567 89",
+      "bic": null,
+      "reference": "R-2025-41"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g2",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "107.90"
+      }
+    ],
+    "transfers": [
+      {
+        "date": "2025-07-14",
+        "amount": "107.90",
+        "note": "Zahlungsdatum geschätzt (Rechnungsdatum)"
+      }
+    ],
+    "path": [
+      "archive_test/bill/david/fahrradwerkstatt-speichenglueck_r-2025-41/2025-07-14_fahrradwerkstatt-speichenglueck_invoice_r-2025-41.pdf"
+    ],
+    "text": [
+      "Fahrradwerkstatt Speichenglück"
+    ],
+    "text_once": []
+  }
+}

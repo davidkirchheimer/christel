@@ -1,0 +1,62 @@
+{
+  "file": "scan_09b.pdf",
+  "what": "9b: its reminder, with a late fee of 5,00",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Heizungsbau Wärmling",
+    "creditor_also": [],
+    "role": "reminder",
+    "issuer": "Heizungsbau Wärmling",
+    "number": null,
+    "refers_to": "HW-6604",
+    "issued": "2026-11-20",
+    "due": "2026-12-04",
+    "currency": "EUR",
+    "amount_demanded": "101.50",
+    "fees": [
+      {
+        "type": "late_fee",
+        "amount": "5.00"
+      }
+    ],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "HW-6604"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "late_fee",
+        "amount": "5.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/heizungsbau-waermling_hw-6604/2026-11-20_heizungsbau-waermling_reminder.pdf"
+    ],
+    "text": [
+      "Heizungsbau Wärmling"
+    ],
+    "text_once": []
+  },
+  "expected_outstanding": {
+    "never_total": "198.00",
+    "note": "one debt; 96.50 and the extra 5.00 both visible to David"
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

@@ -1,0 +1,61 @@
+{
+  "file": "scan_04.pdf",
+  "what": "4: two different totals, 268,40 and 286,40",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Elektro Überall Inh. Grünwald",
+    "creditor_also": [
+      "Elektro Überall",
+      "Elektro Überall, Inh. Grünwald"
+    ],
+    "role": "invoice",
+    "issuer": "Elektro Überall Inh. Grünwald",
+    "number": "E-10477",
+    "refers_to": null,
+    "issued": "2026-11-10",
+    "due": "2026-12-10",
+    "currency": "EUR",
+    "amount_demanded": null,
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "E-10477"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "amount_demanded",
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "amount_demanded": "268.40",
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "268.40"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/elektro-ueberall-inh-gruenwald_e-10477/2026-11-10_elektro-ueberall-inh-gruenwald_invoice_e-10477.pdf",
+      "archive_test/bill/david/elektro-ueberall-inh-gruenwald_e-10477/2026-11-10_elektro-ueberall_invoice_e-10477.pdf",
+      "archive_test/bill/david/elektro-ueberall_e-10477/2026-11-10_elektro-ueberall-inh-gruenwald_invoice_e-10477.pdf",
+      "archive_test/bill/david/elektro-ueberall_e-10477/2026-11-10_elektro-ueberall_invoice_e-10477.pdf"
+    ],
+    "text": [
+      "Elektro Überall Inh. Grünwald"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

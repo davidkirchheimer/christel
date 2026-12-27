@@ -1,0 +1,45 @@
+{
+  "file": "scan_10b.pdf",
+  "what": "10b: the original arrives later; David says that they belong together",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Schornsteinfeger Rußmüller",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Schornsteinfeger Rußmüller",
+    "number": "RM-5046",
+    "refers_to": null,
+    "issued": "2026-10-21",
+    "due": "2026-11-21",
+    "currency": "EUR",
+    "amount_demanded": "67.80",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": "DE91 1000 0000 0123 4567 89",
+      "bic": null,
+      "reference": "RM-5046"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "human_review",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/schornsteinfeger-russmueller_rm-5046/2026-10-21_schornsteinfeger-russmueller_invoice_rm-5046.pdf"
+    ],
+    "text": [
+      "Schornsteinfeger Rußmüller"
+    ],
+    "text_once": []
+  },
+  "expected_total": "67.80",
+  "expected_question": "which bill"
+}

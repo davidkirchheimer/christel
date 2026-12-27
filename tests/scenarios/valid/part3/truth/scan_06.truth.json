@@ -1,0 +1,54 @@
+{
+  "file": "scan_06.pdf",
+  "what": "receipt",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Buchhandlung Lesefrüchte",
+    "creditor_also": [],
+    "role": "receipt",
+    "issuer": "Buchhandlung Lesefrüchte",
+    "number": "B-30718",
+    "refers_to": null,
+    "issued": "2025-10-18",
+    "due": null,
+    "currency": "EUR",
+    "amount_demanded": "59.50",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": "DE91 1000 0000 0123 4567 89",
+      "bic": null,
+      "reference": null
+    },
+    "payment_method": null,
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g4",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "59.50"
+      }
+    ],
+    "transfers": [
+      {
+        "date": "2025-10-18",
+        "amount": "59.50",
+        "note": null
+      }
+    ],
+    "path": [
+      "archive_test/bill/david/buchhandlung-lesefruechte_b-30718/2025-10-18_buchhandlung-lesefruechte_receipt_b-30718.pdf"
+    ],
+    "text": [
+      "Buchhandlung Lesefrüchte"
+    ],
+    "text_once": []
+  }
+}

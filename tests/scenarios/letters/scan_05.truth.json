@@ -1,0 +1,63 @@
+{
+  "file": "scan_05.pdf",
+  "what": "E: collection company for A; repeats the 5,00 and adds 32,40",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Physiotherapie Grünspecht",
+    "creditor_also": [],
+    "role": "collection",
+    "issuer": "Inkasso Rabenstein GmbH",
+    "number": "INK-99321",
+    "refers_to": "PG-2026-0815",
+    "issued": "2026-12-14",
+    "due": "2027-01-04",
+    "currency": "EUR",
+    "amount_demanded": "221.90",
+    "fees": [
+      {
+        "type": "late_fee",
+        "amount": "5.00"
+      },
+      {
+        "type": "collection_fee",
+        "amount": "32.40"
+      }
+    ],
+    "pay_to": {
+      "payee": "Inkasso Rabenstein GmbH",
+      "iban": "DE75512108001245126199",
+      "bic": "SOGEDEFFXXX",
+      "reference": "INK-99321"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "collection_fee",
+        "amount": "32.40"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/physiotherapie-gruenspecht_pg-2026-0815/2026-12-14_inkasso-rabenstein_collection_ink-99321.pdf"
+    ],
+    "text": [
+      "Inkasso Rabenstein GmbH",
+      "Physiotherapie Grünspecht",
+      "Grüßen"
+    ],
+    "text_once": [
+      "221,90",
+      "32,40"
+    ]
+  },
+  "expected_warning": "payee"
+}

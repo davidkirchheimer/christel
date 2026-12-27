@@ -1,0 +1,55 @@
+{
+  "file": "scan_10a.pdf",
+  "what": "10a: a reminder whose original is not there",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Schornsteinfeger Rußmüller",
+    "creditor_also": [],
+    "role": "reminder",
+    "issuer": "Schornsteinfeger Rußmüller",
+    "number": null,
+    "refers_to": "RM-5046",
+    "issued": "2026-11-30",
+    "due": "2026-12-14",
+    "currency": "EUR",
+    "amount_demanded": "67.80",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "RM-5046"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "67.80"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/schornsteinfeger-russmueller_rm-5046/2026-11-30_schornsteinfeger-russmueller_reminder.pdf"
+    ],
+    "text": [
+      "Schornsteinfeger Rußmüller"
+    ],
+    "text_once": []
+  },
+  "expected_total": "67.80",
+  "expected_warning": "original is missing",
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

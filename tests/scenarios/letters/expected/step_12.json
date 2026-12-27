@@ -1,0 +1,117 @@
+{
+  "step": "Asks to send it again: refused",
+  "scans": "..",
+  "database": "unchanged",
+  "inbox": [],
+  "pending": [],
+  "outbox": "empty",
+  "may_change": [],
+  "bills": [
+    {
+      "label": "first",
+      "letters": [
+        "scan_01",
+        "scan_02",
+        "scan_04",
+        "scan_05"
+      ],
+      "charges": [
+        {
+          "type": "principal",
+          "amount": "184.50",
+          "from": "scan_01"
+        },
+        {
+          "type": "late_fee",
+          "amount": "5.00",
+          "from": "scan_04"
+        },
+        {
+          "type": "collection_fee",
+          "amount": "32.40",
+          "from": "scan_05"
+        }
+      ],
+      "references": [
+        "PG-2026-0815",
+        "INK-99321"
+      ],
+      "transfers": [
+        {
+          "date": "today",
+          "amount": "100.00",
+          "paid_to": "Physiotherapie Grünspecht",
+          "reference": "PG-2026-0815"
+        },
+        {
+          "date": "today",
+          "amount": "100.00",
+          "paid_to": "Inkasso Rabenstein GmbH",
+          "reference": "INK-99321"
+        },
+        {
+          "date": "today",
+          "amount": "21.90",
+          "paid_to": "Inkasso Rabenstein GmbH",
+          "reference": "INK-99321"
+        }
+      ],
+      "history": [],
+      "totals": {
+        "owed": "221.90",
+        "paid": "221.90",
+        "open": "0.00",
+        "reclaimed": "184.50",
+        "refunded": "0.00",
+        "missing": "184.50"
+      },
+      "newest_demand": "scan_05"
+    },
+    {
+      "label": "second",
+      "letters": [
+        "scan_06"
+      ],
+      "charges": [
+        {
+          "type": "principal",
+          "amount": "90.00",
+          "from": "scan_06"
+        }
+      ],
+      "references": [
+        "AL-4471"
+      ],
+      "transfers": [],
+      "history": [],
+      "totals": {
+        "owed": "90.00",
+        "paid": "0.00",
+        "open": "90.00",
+        "reclaimed": "90.00",
+        "refunded": "0.00",
+        "missing": "90.00"
+      },
+      "newest_demand": "scan_06"
+    }
+  ],
+  "reclaims": [
+    {
+      "to": "health_insurance",
+      "submitted": "today",
+      "sent_by": "email",
+      "parts": [
+        {
+          "bill": "first",
+          "amount": "184.50"
+        },
+        {
+          "bill": "second",
+          "amount": "90.00"
+        }
+      ]
+    }
+  ],
+  "refunds": [],
+  "papers": []
+}

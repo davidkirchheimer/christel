@@ -1,0 +1,60 @@
+{
+  "file": "scan_03.pdf",
+  "what": "3: first name of the addressee unreadable",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": null,
+    "creditor": "Zahnarztpraxis Dr. Jörg Süßmilch",
+    "creditor_also": [
+      "Dr. Jörg Süßmilch"
+    ],
+    "role": "invoice",
+    "issuer": "Zahnarztpraxis Dr. Jörg Süßmilch",
+    "number": "Z-5528",
+    "refers_to": null,
+    "issued": "2026-10-28",
+    "due": "2026-11-28",
+    "currency": "EUR",
+    "amount_demanded": "129.20",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "Z-5528"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "addressee",
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "addressee": "christel",
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "129.20"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/christel/dr-joerg-suessmilch_z-5528/2026-10-28_dr-joerg-suessmilch_invoice_z-5528.pdf",
+      "archive_test/bill_medical/christel/dr-joerg-suessmilch_z-5528/2026-10-28_zahnarztpraxis-dr-joerg-suessmilch_invoice_z-5528.pdf",
+      "archive_test/bill_medical/christel/zahnarztpraxis-dr-joerg-suessmilch_z-5528/2026-10-28_dr-joerg-suessmilch_invoice_z-5528.pdf",
+      "archive_test/bill_medical/christel/zahnarztpraxis-dr-joerg-suessmilch_z-5528/2026-10-28_zahnarztpraxis-dr-joerg-suessmilch_invoice_z-5528.pdf"
+    ],
+    "text": [
+      "Zahnarztpraxis Dr. Jörg Süßmilch"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

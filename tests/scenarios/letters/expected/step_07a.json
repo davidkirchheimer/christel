@@ -1,0 +1,55 @@
+{
+  "step": "Ingests D, a final reminder with a fee of 5,00: filed without a question, the 100,00 explain the rest",
+  "scans": "..",
+  "database": "changed",
+  "inbox": [],
+  "pending": [],
+  "outbox": "absent",
+  "may_change": [],
+  "bills": [
+    {
+      "label": "first",
+      "letters": [
+        "scan_01",
+        "scan_02",
+        "scan_04"
+      ],
+      "charges": [
+        {
+          "type": "principal",
+          "amount": "184.50",
+          "from": "scan_01"
+        },
+        {
+          "type": "late_fee",
+          "amount": "5.00",
+          "from": "scan_04"
+        }
+      ],
+      "references": [
+        "PG-2026-0815"
+      ],
+      "transfers": [
+        {
+          "date": "today",
+          "amount": "100.00",
+          "paid_to": "Physiotherapie Grünspecht",
+          "reference": "PG-2026-0815"
+        }
+      ],
+      "history": [],
+      "totals": {
+        "owed": "189.50",
+        "paid": "100.00",
+        "open": "89.50",
+        "reclaimed": "0.00",
+        "refunded": "0.00",
+        "missing": "0.00"
+      },
+      "newest_demand": "scan_04"
+    }
+  ],
+  "reclaims": [],
+  "refunds": [],
+  "papers": []
+}

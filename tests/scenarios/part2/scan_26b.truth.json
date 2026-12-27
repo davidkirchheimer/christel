@@ -1,0 +1,50 @@
+{
+  "file": "scan_26b.pdf",
+  "what": "26b: one of two bills that are combined later",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Podologie Schrittweise",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Podologie Schrittweise",
+    "number": "PS-745",
+    "refers_to": null,
+    "issued": "2026-10-05",
+    "due": "2026-11-05",
+    "currency": "EUR",
+    "amount_demanded": "80.00",
+    "fees": [],
+    "pay_to": {
+      "payee": "Podologie Schrittweise",
+      "iban": "DE88100900001234567892",
+      "bic": null,
+      "reference": "PS-745"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g2",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "80.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/podologie-schrittweise_ps-745/2026-10-05_podologie-schrittweise_invoice_ps-745.pdf"
+    ],
+    "text": [
+      "Podologie Schrittweise"
+    ],
+    "text_once": [
+      "gemäß"
+    ]
+  }
+}

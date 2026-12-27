@@ -1,0 +1,50 @@
+{
+  "file": "scan_05.pdf",
+  "what": "5: no invoice number",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Dachdeckerei Schönwetter",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Dachdeckerei Schönwetter",
+    "number": null,
+    "refers_to": null,
+    "issued": "2026-11-16",
+    "due": "2026-12-16",
+    "currency": "EUR",
+    "amount_demanded": "85.00",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": "DE91 1000 0000 0123 4567 89",
+      "bic": null,
+      "reference": "Dachrinne Mustermann"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "85.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/dachdeckerei-schoenwetter_2026-11-16/2026-11-16_dachdeckerei-schoenwetter_invoice.pdf"
+    ],
+    "text": [
+      "Dachdeckerei Schönwetter"
+    ],
+    "text_once": []
+  },
+  "expected_total": "85.00",
+  "expected_warning": "no invoice number"
+}

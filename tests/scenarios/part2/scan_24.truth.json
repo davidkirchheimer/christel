@@ -1,0 +1,54 @@
+{
+  "file": "scan_24.pdf",
+  "what": "24: an unpaid bill that is stamped 'Kopie'",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Gemeinschaftspraxis Drosselweg",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Gemeinschaftspraxis Drosselweg",
+    "number": "GD-1175",
+    "refers_to": null,
+    "issued": "2026-11-26",
+    "due": "2026-12-28",
+    "currency": "EUR",
+    "amount_demanded": "62.00",
+    "fees": [],
+    "pay_to": {
+      "payee": "Gemeinschaftspraxis Drosselweg",
+      "iban": "DE68210501700012345678",
+      "bic": null,
+      "reference": "GD-1175"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "human_review",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "62.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/gemeinschaftspraxis-drosselweg_gd-1175/2026-11-26_gemeinschaftspraxis-drosselweg_invoice_gd-1175.pdf"
+    ],
+    "text": [
+      "Gemeinschaftspraxis Drosselweg"
+    ],
+    "text_once": [
+      "62,00",
+      "Impfung"
+    ]
+  },
+  "expected_question": "copy",
+  "expected_total": "62.00",
+  "expected_list": "to be transferred"
+}

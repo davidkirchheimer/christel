@@ -1,0 +1,20 @@
+{
+  "file": "scan_14.pdf",
+  "what": "14: two bills of one vendor in one PDF",
+  "expected_outcome": "never filed; David is asked to split it",
+  "expected_route": "human_review",
+  "expected_reason": "2 separate bills",
+  "answer_if_asked": {
+    "dismiss": true
+  },
+  "bills": [
+    {
+      "number": "MF-0911",
+      "amount_demanded": "124.00"
+    },
+    {
+      "number": "MF-1023",
+      "amount_demanded": "93.00"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "file": "scan_03.pdf",
+  "what": "C: exact copy of A",
+  "expected_outcome": "duplicate"
+}

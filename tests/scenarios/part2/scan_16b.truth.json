@@ -1,0 +1,57 @@
+{
+  "file": "scan_16b.pdf",
+  "what": "16b: a collection company names the original invoice",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Tischlerei Eschenbrück",
+    "creditor_also": [],
+    "role": "collection",
+    "issuer": "Forderungsmanagement Kühnast GmbH",
+    "number": "K-70518",
+    "refers_to": "TE-3120",
+    "issued": "2026-11-30",
+    "due": "2026-12-14",
+    "currency": "EUR",
+    "amount_demanded": "357.00",
+    "fees": [
+      {
+        "type": "collection_fee",
+        "amount": "45.00"
+      }
+    ],
+    "pay_to": {
+      "payee": "Forderungsmanagement Kühnast GmbH",
+      "iban": "DE68210501700012345678",
+      "bic": null,
+      "reference": "K-70518"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "collection_fee",
+        "amount": "45.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/tischlerei-eschenbrueck_te-3120/2026-11-30_forderungsmanagement-kuehnast_collection_k-70518.pdf"
+    ],
+    "text": [
+      "Forderungsmanagement Kühnast GmbH"
+    ],
+    "text_once": [
+      "45,00"
+    ]
+  },
+  "expected_total": "357.00",
+  "expected_warning": "payee"
+}

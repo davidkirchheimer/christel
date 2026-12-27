@@ -1,0 +1,74 @@
+{
+  "step": "Pays 100,00 and then 21,90",
+  "scans": "..",
+  "database": "changed",
+  "inbox": [],
+  "pending": [],
+  "outbox": "absent",
+  "may_change": [],
+  "bills": [
+    {
+      "label": "first",
+      "letters": [
+        "scan_01",
+        "scan_02",
+        "scan_04",
+        "scan_05"
+      ],
+      "charges": [
+        {
+          "type": "principal",
+          "amount": "184.50",
+          "from": "scan_01"
+        },
+        {
+          "type": "late_fee",
+          "amount": "5.00",
+          "from": "scan_04"
+        },
+        {
+          "type": "collection_fee",
+          "amount": "32.40",
+          "from": "scan_05"
+        }
+      ],
+      "references": [
+        "PG-2026-0815",
+        "INK-99321"
+      ],
+      "transfers": [
+        {
+          "date": "today",
+          "amount": "100.00",
+          "paid_to": "Physiotherapie Grünspecht",
+          "reference": "PG-2026-0815"
+        },
+        {
+          "date": "today",
+          "amount": "100.00",
+          "paid_to": "Inkasso Rabenstein GmbH",
+          "reference": "INK-99321"
+        },
+        {
+          "date": "today",
+          "amount": "21.90",
+          "paid_to": "Inkasso Rabenstein GmbH",
+          "reference": "INK-99321"
+        }
+      ],
+      "history": [],
+      "totals": {
+        "owed": "221.90",
+        "paid": "221.90",
+        "open": "0.00",
+        "reclaimed": "0.00",
+        "refunded": "0.00",
+        "missing": "0.00"
+      },
+      "newest_demand": "scan_05"
+    }
+  ],
+  "reclaims": [],
+  "refunds": [],
+  "papers": []
+}

@@ -1,0 +1,61 @@
+{
+  "file": "scan_17.pdf",
+  "what": "17: a collection company; the original invoice was never scanned",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Kfz-Werkstatt Röhrich",
+    "creditor_also": [],
+    "role": "collection",
+    "issuer": "Forderungsmanagement Kühnast GmbH",
+    "number": "K-70966",
+    "refers_to": "KR-815-26",
+    "issued": "2026-12-07",
+    "due": "2026-12-21",
+    "currency": "EUR",
+    "amount_demanded": "173.50",
+    "fees": [
+      {
+        "type": "collection_fee",
+        "amount": "27.50"
+      }
+    ],
+    "pay_to": {
+      "payee": "Forderungsmanagement Kühnast GmbH",
+      "iban": "DE68210501700012345678",
+      "bic": null,
+      "reference": "K-70966"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "146.00"
+      },
+      {
+        "type": "collection_fee",
+        "amount": "27.50"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/kfz-werkstatt-roehrich_kr-815-26/2026-12-07_forderungsmanagement-kuehnast_collection_k-70966.pdf"
+    ],
+    "text": [
+      "Forderungsmanagement Kühnast GmbH"
+    ],
+    "text_once": [
+      "27,50"
+    ]
+  },
+  "expected_total": "173.50",
+  "expected_warning": "original is missing"
+}

@@ -1,0 +1,64 @@
+{
+  "file": "scan_22c.pdf",
+  "what": "22c: the insurer refuses part of one bill",
+  "truth": {
+    "category": "paper",
+    "addressee": "david",
+    "issuer": "Krankenversicherung Eichenhöhe AG",
+    "date": "2026-12-21",
+    "object_by": "2027-01-25"
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": null,
+    "charges": [],
+    "transfers": [],
+    "path": [
+      "archive_test/paper/david/2026-12-21_krankenversicherung-eichenhoehe_*.pdf"
+    ],
+    "text": [
+      "Krankenversicherung Eichenhöhe AG"
+    ],
+    "text_once": [
+      "154,00",
+      "kosmetische"
+    ]
+  },
+  "before_this": {
+    "reclaim": {
+      "to": "health_insurance",
+      "submitted": "2026-12-01",
+      "sent_by": "other",
+      "parts": [
+        {
+          "number": "HB-5521",
+          "amount": "132.40"
+        },
+        {
+          "number": "OM-0917",
+          "amount": "58.00"
+        }
+      ]
+    }
+  },
+  "nothing_recorded_until_confirmed": true,
+  "expected_refund": {
+    "amount": "154.00",
+    "parts": [
+      {
+        "number": "HB-5521",
+        "amount": "96.00",
+        "refused": "36.40",
+        "reason": "kosmetische Leistung"
+      },
+      {
+        "number": "OM-0917",
+        "amount": "58.00",
+        "refused": null,
+        "reason": null
+      }
+    ]
+  }
+}

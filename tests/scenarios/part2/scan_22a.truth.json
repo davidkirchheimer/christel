@@ -1,0 +1,50 @@
+{
+  "file": "scan_22a.pdf",
+  "what": "22a: a medical bill that was reclaimed",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Hautarztpraxis Dr. Birkenfeld",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Hautarztpraxis Dr. Birkenfeld",
+    "number": "HB-5521",
+    "refers_to": null,
+    "issued": "2026-10-12",
+    "due": "2026-11-12",
+    "currency": "EUR",
+    "amount_demanded": "132.40",
+    "fees": [],
+    "pay_to": {
+      "payee": "Hautarztpraxis Dr. Birkenfeld",
+      "iban": "DE12500105170648489890",
+      "bic": null,
+      "reference": "HB-5521"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "132.40"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/hautarztpraxis-dr-birkenfeld_hb-5521/2026-10-12_hautarztpraxis-dr-birkenfeld_invoice_hb-5521.pdf"
+    ],
+    "text": [
+      "Hautarztpraxis Dr. Birkenfeld"
+    ],
+    "text_once": [
+      "Laserbehandlung und Nachsorge"
+    ]
+  }
+}

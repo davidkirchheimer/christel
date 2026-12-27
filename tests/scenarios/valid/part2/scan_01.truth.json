@@ -1,0 +1,50 @@
+{
+  "file": "scan_01.pdf",
+  "what": "1: clean, readable bill (control)",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Malerbetrieb Königsfeld GmbH",
+    "creditor_also": [
+      "Malerbetrieb Königsfeld"
+    ],
+    "role": "invoice",
+    "issuer": "Malerbetrieb Königsfeld GmbH",
+    "number": "2026-3382",
+    "refers_to": null,
+    "issued": "2026-11-05",
+    "due": "2026-12-05",
+    "currency": "EUR",
+    "amount_demanded": "773.50",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": "DE91 1000 0000 0123 4567 89",
+      "bic": null,
+      "reference": "2026-3382"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "773.50"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/malerbetrieb-koenigsfeld_2026-3382/2026-11-05_malerbetrieb-koenigsfeld_invoice_2026-3382.pdf"
+    ],
+    "text": [
+      "Malerbetrieb Königsfeld GmbH"
+    ],
+    "text_once": []
+  }
+}

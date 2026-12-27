@@ -1,0 +1,71 @@
+{
+  "file": "scan_23.pdf",
+  "what": "23: copy of an invoice that the insurer pays directly",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": null,
+    "creditor": "Klinik am Rosengarten",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Klinik am Rosengarten",
+    "number": "KR-60412",
+    "refers_to": null,
+    "issued": "2026-11-19",
+    "due": "2026-12-19",
+    "currency": "EUR",
+    "amount_demanded": "850.00",
+    "fees": [],
+    "pay_to": {
+      "payee": "Klinik am Rosengarten",
+      "iban": "DE12500105170648489890",
+      "bic": null,
+      "reference": "KR-60412"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "addressee"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "addressee": "david"
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "850.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/klinik-am-rosengarten_kr-60412/2026-11-19_klinik-am-rosengarten_invoice_kr-60412.pdf"
+    ],
+    "text": [
+      "Klinik am Rosengarten"
+    ],
+    "text_once": [
+      "850,00",
+      "Überwachung"
+    ]
+  },
+  "printed_addressee": "Krankenversicherung Eichenhöhe AG",
+  "expected_question": "copy",
+  "then": {
+    "mark_records_only": {
+      "paid_by": "Krankenversicherung Eichenhöhe AG",
+      "note": null
+    }
+  },
+  "expected_after": {
+    "owed": "0.00",
+    "open": "0.00",
+    "listed_as_outstanding": false,
+    "can_be_paid": false,
+    "can_be_reclaimed": false,
+    "found_by_search": true
+  }
+}

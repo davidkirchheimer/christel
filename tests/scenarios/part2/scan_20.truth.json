@@ -1,0 +1,55 @@
+{
+  "file": "scan_20.pdf",
+  "what": "20: a billing service collects for the practice",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Praxis Dr. Edeltraud Süßkind",
+    "creditor_also": [
+      "Dr. Edeltraud Süßkind"
+    ],
+    "role": "invoice",
+    "issuer": "Ärztliche Verrechnungsstelle Mondsee GmbH",
+    "number": "VM-610044",
+    "refers_to": null,
+    "issued": "2026-11-27",
+    "due": "2026-12-27",
+    "currency": "EUR",
+    "amount_demanded": "111.80",
+    "fees": [],
+    "pay_to": {
+      "payee": "Ärztliche Verrechnungsstelle Mondsee GmbH",
+      "iban": "DE75512108001245126199",
+      "bic": "SOGEDEFFXXX",
+      "reference": "VM-610044"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "111.80"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/dr-edeltraud-suesskind_vm-610044/2026-11-27_aerztliche-verrechnungsstelle-mondsee_invoice_vm-610044.pdf",
+      "archive_test/bill_medical/david/praxis-dr-edeltraud-suesskind_vm-610044/2026-11-27_aerztliche-verrechnungsstelle-mondsee_invoice_vm-610044.pdf"
+    ],
+    "text": [
+      "Praxis Dr. Edeltraud Süßkind",
+      "Ärztliche Verrechnungsstelle Mondsee GmbH"
+    ],
+    "text_once": [
+      "111,80"
+    ]
+  },
+  "expected_total": "111.80"
+}

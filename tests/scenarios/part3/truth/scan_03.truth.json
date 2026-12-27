@@ -1,0 +1,62 @@
+{
+  "file": "scan_03.pdf",
+  "what": "bill with an unclear addressee",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": null,
+    "creditor": "Optik Weitblick",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Optik Weitblick",
+    "number": "OW-9053",
+    "refers_to": null,
+    "issued": "2025-09-02",
+    "due": "2025-10-02",
+    "currency": "EUR",
+    "amount_demanded": "236.00",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "OW-9053"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "addressee",
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "addressee": "christel",
+    "category": "bill_medical",
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g3",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "236.00"
+      }
+    ],
+    "transfers": [
+      {
+        "date": "2025-09-02",
+        "amount": "236.00",
+        "note": "Zahlungsdatum geschätzt (Rechnungsdatum)"
+      }
+    ],
+    "path": [
+      "archive_test/bill_medical/christel/optik-weitblick_ow-9053/2025-09-02_optik-weitblick_invoice_ow-9053.pdf"
+    ],
+    "text": [
+      "Optik Weitblick"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

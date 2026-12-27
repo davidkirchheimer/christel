@@ -1,0 +1,49 @@
+{
+  "file": "scan_19a.pdf",
+  "what": "19a: will be debited, not to be transferred",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Stadtwerke Lüttenau",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Stadtwerke Lüttenau",
+    "number": "SW-552901",
+    "refers_to": null,
+    "issued": "2026-12-15",
+    "due": "2027-01-05",
+    "currency": "EUR",
+    "amount_demanded": "73.50",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": null
+    },
+    "payment_method": "direct_debit",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "73.50"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/stadtwerke-luettenau_sw-552901/2026-12-15_stadtwerke-luettenau_invoice_sw-552901.pdf"
+    ],
+    "text": [
+      "Stadtwerke Lüttenau"
+    ],
+    "text_once": []
+  },
+  "expected_list": "will be debited"
+}

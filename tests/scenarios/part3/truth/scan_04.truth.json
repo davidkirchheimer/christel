@@ -1,0 +1,53 @@
+{
+  "file": "scan_04.pdf",
+  "what": "reminder for scan_01",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Praxis für Ergotherapie Kranich",
+    "creditor_also": [
+      "Ergotherapie Kranich"
+    ],
+    "role": "reminder",
+    "issuer": "Praxis für Ergotherapie Kranich",
+    "number": null,
+    "refers_to": "EK-1207",
+    "issued": "2025-06-20",
+    "due": "2025-07-04",
+    "currency": "EUR",
+    "amount_demanded": "208.00",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "EK-1207"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/ergotherapie-kranich_ek-1207/2025-06-20_ergotherapie-kranich_reminder.pdf",
+      "archive_test/bill_medical/david/ergotherapie-kranich_ek-1207/2025-06-20_praxis-fuer-ergotherapie-kranich_reminder.pdf",
+      "archive_test/bill_medical/david/praxis-fuer-ergotherapie-kranich_ek-1207/2025-06-20_ergotherapie-kranich_reminder.pdf",
+      "archive_test/bill_medical/david/praxis-fuer-ergotherapie-kranich_ek-1207/2025-06-20_praxis-fuer-ergotherapie-kranich_reminder.pdf"
+    ],
+    "text": [
+      "Praxis für Ergotherapie Kranich"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

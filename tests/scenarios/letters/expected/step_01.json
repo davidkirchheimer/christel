@@ -1,0 +1,27 @@
+{
+  "step": "Ingests A: it waits, because the person is unclear",
+  "scans": "..",
+  "database": "unchanged",
+  "inbox": [
+    "scan_01.pdf"
+  ],
+  "pending": [
+    {
+      "file": "scan_01.pdf",
+      "models": [
+        "claude-haiku-5-5",
+        "claude-haiku-5-5",
+        "claude-sonnet-5-6"
+      ],
+      "flagged": [
+        "addressee"
+      ]
+    }
+  ],
+  "outbox": "absent",
+  "may_change": [],
+  "bills": [],
+  "reclaims": [],
+  "refunds": [],
+  "papers": []
+}

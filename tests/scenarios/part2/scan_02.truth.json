@@ -1,0 +1,60 @@
+{
+  "file": "scan_02.pdf",
+  "what": "2: addressee missing",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": null,
+    "creditor": "Hautarztpraxis Dr. Silke Möwe",
+    "creditor_also": [
+      "Dr. Silke Möwe"
+    ],
+    "role": "invoice",
+    "issuer": "Hautarztpraxis Dr. Silke Möwe",
+    "number": "HM-20931",
+    "refers_to": null,
+    "issued": "2026-10-20",
+    "due": "2026-11-20",
+    "currency": "EUR",
+    "amount_demanded": "61.40",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "HM-20931"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "addressee",
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "addressee": "david",
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "61.40"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/dr-silke-moewe_hm-20931/2026-10-20_dr-silke-moewe_invoice_hm-20931.pdf",
+      "archive_test/bill_medical/david/dr-silke-moewe_hm-20931/2026-10-20_hautarztpraxis-dr-silke-moewe_invoice_hm-20931.pdf",
+      "archive_test/bill_medical/david/hautarztpraxis-dr-silke-moewe_hm-20931/2026-10-20_dr-silke-moewe_invoice_hm-20931.pdf",
+      "archive_test/bill_medical/david/hautarztpraxis-dr-silke-moewe_hm-20931/2026-10-20_hautarztpraxis-dr-silke-moewe_invoice_hm-20931.pdf"
+    ],
+    "text": [
+      "Hautarztpraxis Dr. Silke Möwe"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

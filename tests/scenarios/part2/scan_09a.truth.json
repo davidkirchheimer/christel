@@ -1,0 +1,53 @@
+{
+  "file": "scan_09a.pdf",
+  "what": "9a: the bill",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Heizungsbau Wärmling",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Heizungsbau Wärmling",
+    "number": "HW-6604",
+    "refers_to": null,
+    "issued": "2026-10-01",
+    "due": "2026-10-31",
+    "currency": "EUR",
+    "amount_demanded": "96.50",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "HW-6604"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "96.50"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/heizungsbau-waermling_hw-6604/2026-10-01_heizungsbau-waermling_invoice_hw-6604.pdf"
+    ],
+    "text": [
+      "Heizungsbau Wärmling"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

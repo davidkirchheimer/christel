@@ -1,0 +1,58 @@
+{
+  "file": "scan_11a.pdf",
+  "what": "11: one of two different bills, same vendor and amount",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Tierarztpraxis Dr. Käthe Löwenherz",
+    "creditor_also": [
+      "Dr. Käthe Löwenherz"
+    ],
+    "role": "invoice",
+    "issuer": "Tierarztpraxis Dr. Käthe Löwenherz",
+    "number": "TL-3301",
+    "refers_to": null,
+    "issued": "2026-09-14",
+    "due": "2026-10-14",
+    "currency": "EUR",
+    "amount_demanded": "78.30",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": null,
+      "bic": null,
+      "reference": "TL-3301"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [
+    "pay_to.iban"
+  ],
+  "expected_route": "human_review",
+  "answer_if_asked": {
+    "pay_to.iban": null
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "78.30"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/dr-kaethe-loewenherz_tl-3301/2026-09-14_dr-kaethe-loewenherz_invoice_tl-3301.pdf",
+      "archive_test/bill/david/dr-kaethe-loewenherz_tl-3301/2026-09-14_tierarztpraxis-dr-kaethe-loewenherz_invoice_tl-3301.pdf",
+      "archive_test/bill/david/tierarztpraxis-dr-kaethe-loewenherz_tl-3301/2026-09-14_dr-kaethe-loewenherz_invoice_tl-3301.pdf",
+      "archive_test/bill/david/tierarztpraxis-dr-kaethe-loewenherz_tl-3301/2026-09-14_tierarztpraxis-dr-kaethe-loewenherz_invoice_tl-3301.pdf"
+    ],
+    "text": [
+      "Tierarztpraxis Dr. Käthe Löwenherz"
+    ],
+    "text_once": []
+  },
+  "printed_iban": "DE00 0000 0000 0000 0000 00"
+}

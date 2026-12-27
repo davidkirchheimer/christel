@@ -1,0 +1,57 @@
+{
+  "file": "scan_08.pdf",
+  "what": "H: a bill for Christel, sent c/o David",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "christel",
+    "creditor": "Kardiologische Praxis Dr. Mühlbauer",
+    "creditor_also": [
+      "Dr. Mühlbauer"
+    ],
+    "role": "invoice",
+    "issuer": "Kardiologische Praxis Dr. Mühlbauer",
+    "number": "KM-2093",
+    "refers_to": null,
+    "issued": "2026-11-25",
+    "due": "2026-12-28",
+    "currency": "EUR",
+    "amount_demanded": "118.60",
+    "fees": [],
+    "pay_to": {
+      "payee": "Kardiologische Praxis Dr. Mühlbauer",
+      "iban": "DE68210501700012345678",
+      "bic": null,
+      "reference": "KM-2093"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "118.60"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/christel/dr-muehlbauer_km-2093/2026-11-25_dr-muehlbauer_invoice_km-2093.pdf",
+      "archive_test/bill_medical/christel/dr-muehlbauer_km-2093/2026-11-25_kardiologische-praxis-dr-muehlbauer_invoice_km-2093.pdf",
+      "archive_test/bill_medical/christel/kardiologische-praxis-dr-muehlbauer_km-2093/2026-11-25_dr-muehlbauer_invoice_km-2093.pdf",
+      "archive_test/bill_medical/christel/kardiologische-praxis-dr-muehlbauer_km-2093/2026-11-25_kardiologische-praxis-dr-muehlbauer_invoice_km-2093.pdf"
+    ],
+    "text": [
+      "Kardiologische Praxis Dr. Mühlbauer",
+      "Grüßen"
+    ],
+    "text_once": [
+      "118,60",
+      "Ultraschall"
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "file": "scan_07.pdf",
+  "what": "7: handwritten digits, 1/7 and 4/9 hard to tell apart",
+  "truth": {
+    "category": "bill",
+    "addressee": "david",
+    "creditor": "Schreinerei Holzwürmle",
+    "creditor_also": [],
+    "role": "invoice",
+    "issuer": "Schreinerei Holzwürmle",
+    "number": "4197-14",
+    "refers_to": null,
+    "issued": "2026-11-17",
+    "due": null,
+    "currency": "EUR",
+    "amount_demanded": "174.19",
+    "fees": [],
+    "pay_to": {
+      "payee": null,
+      "iban": "DE91 1000 0000 0123 4567 89",
+      "bic": null,
+      "reference": "4197-14"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "either",
+  "answer_if_asked": {
+    "amount_demanded": "174.19",
+    "number": "4197-14",
+    "issued": "2026-11-17",
+    "pay_to.reference": "4197-14"
+  },
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "174.19"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill/david/schreinerei-holzwuermle_4197-14/2026-11-17_schreinerei-holzwuermle_invoice_4197-14.pdf"
+    ],
+    "text": [
+      "Schreinerei Holzwürmle"
+    ],
+    "text_once": []
+  }
+}

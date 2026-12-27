@@ -1,0 +1,57 @@
+{
+  "file": "scan_06.pdf",
+  "what": "F: a second medical bill",
+  "truth": {
+    "category": "bill_medical",
+    "addressee": "david",
+    "creditor": "Augenarztpraxis Dr. Löffelholz",
+    "creditor_also": [
+      "Dr. Löffelholz"
+    ],
+    "role": "invoice",
+    "issuer": "Augenarztpraxis Dr. Löffelholz",
+    "number": "AL-4471",
+    "refers_to": null,
+    "issued": "2026-12-02",
+    "due": "2027-01-02",
+    "currency": "EUR",
+    "amount_demanded": "90.00",
+    "fees": [],
+    "pay_to": {
+      "payee": "Augenarztpraxis Dr. Löffelholz",
+      "iban": "DE12500105170648489890",
+      "bic": null,
+      "reference": "AL-4471"
+    },
+    "payment_method": "transfer",
+    "discount_terms": null,
+    "object_by": null
+  },
+  "unknown": [],
+  "expected_route": "auto",
+  "answer_if_asked": null,
+  "expected": {
+    "bill": "g1",
+    "charges": [
+      {
+        "type": "principal",
+        "amount": "90.00"
+      }
+    ],
+    "transfers": [],
+    "path": [
+      "archive_test/bill_medical/david/augenarztpraxis-dr-loeffelholz_al-4471/2026-12-02_augenarztpraxis-dr-loeffelholz_invoice_al-4471.pdf",
+      "archive_test/bill_medical/david/augenarztpraxis-dr-loeffelholz_al-4471/2026-12-02_dr-loeffelholz_invoice_al-4471.pdf",
+      "archive_test/bill_medical/david/dr-loeffelholz_al-4471/2026-12-02_augenarztpraxis-dr-loeffelholz_invoice_al-4471.pdf",
+      "archive_test/bill_medical/david/dr-loeffelholz_al-4471/2026-12-02_dr-loeffelholz_invoice_al-4471.pdf"
+    ],
+    "text": [
+      "Augenarztpraxis Dr. Löffelholz",
+      "Grüßen"
+    ],
+    "text_once": [
+      "90,00",
+      "beidäugig"
+    ]
+  }
+}
